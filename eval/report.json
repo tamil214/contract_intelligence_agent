@@ -1,11 +1,11 @@
 {
   "versions": {
     "v1": {
-      "mean_context_precision": 0.1875,
-      "mean_context_recall": 0.75,
-      "mean_answer_relevance": 0.8125,
-      "mean_faithfulness": 0.6875,
-      "grounded_rate": 0.75,
+      "mean_context_precision": 0.1731,
+      "mean_context_recall": 0.6923,
+      "mean_answer_relevance": 0.6923,
+      "mean_faithfulness": 0.5385,
+      "grounded_rate": 0.7692,
       "cases": [
         {
           "id": "ev-001",
@@ -16,9 +16,9 @@
           "grounded": true,
           "retrieved_document_ids": [
             "DOC-PWD",
-            "DOC-API",
             "DOC-BILL",
-            "DOC-HR"
+            "DOC-NET",
+            "DOC-CONTRACT-RISK"
           ]
         },
         {
@@ -30,9 +30,9 @@
           "grounded": true,
           "retrieved_document_ids": [
             "DOC-VPN",
+            "DOC-CONTRACT-RISK",
             "DOC-NET",
-            "DOC-PWD",
-            "DOC-BILL"
+            "DOC-HR"
           ]
         },
         {
@@ -46,7 +46,7 @@
             "DOC-API",
             "DOC-HR",
             "DOC-PWD",
-            "DOC-BILL"
+            "DOC-CONTRACT-RISK"
           ]
         },
         {
@@ -74,7 +74,7 @@
             "DOC-HR",
             "DOC-VPN",
             "DOC-PWD",
-            "DOC-BILL"
+            "DOC-API"
           ]
         },
         {
@@ -88,7 +88,7 @@
             "DOC-NET",
             "DOC-API",
             "DOC-PWD",
-            "DOC-BILL"
+            "DOC-CONTRACT-RISK"
           ]
         },
         {
@@ -108,15 +108,80 @@
           "faithfulness": 0.0,
           "grounded": false,
           "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-CONTRACT-SOW",
+            "DOC-BILL",
+            "DOC-HR",
+            "DOC-CONTRACT-MSA"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-PWD",
+            "DOC-HR",
+            "DOC-CONTRACT-RISK"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-CONTRACT-RISK",
+            "DOC-CONTRACT-SOW",
+            "DOC-BILL",
+            "DOC-CONTRACT-DPA"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-NET",
+            "DOC-CONTRACT-DPA",
+            "DOC-CONTRACT-MSA"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
         }
       ]
     },
     "v2": {
-      "mean_context_precision": 0.3125,
-      "mean_context_recall": 0.75,
-      "mean_answer_relevance": 0.8125,
-      "mean_faithfulness": 0.8125,
-      "grounded_rate": 0.875,
+      "mean_context_precision": 0.2821,
+      "mean_context_recall": 0.6923,
+      "mean_answer_relevance": 0.6923,
+      "mean_faithfulness": 0.6154,
+      "grounded_rate": 0.8462,
       "cases": [
         {
           "id": "ev-001",
@@ -138,23 +203,21 @@
           "grounded": true,
           "retrieved_document_ids": [
             "DOC-VPN",
+            "DOC-CONTRACT-RISK",
             "DOC-API",
-            "DOC-BILL",
-            "DOC-HR"
+            "DOC-NET"
           ]
         },
         {
           "id": "ev-003",
-          "context_precision": 0.25,
+          "context_precision": 0.5,
           "context_recall": 1.0,
           "answer_relevance": 1.0,
           "faithfulness": 1.0,
           "grounded": true,
           "retrieved_document_ids": [
             "DOC-API",
-            "DOC-BILL",
-            "DOC-HR",
-            "DOC-PWD"
+            "DOC-HR"
           ]
         },
         {
@@ -171,21 +234,20 @@
         },
         {
           "id": "ev-005",
-          "context_precision": 0.25,
+          "context_precision": 0.3333,
           "context_recall": 1.0,
           "answer_relevance": 1.0,
           "faithfulness": 1.0,
           "grounded": true,
           "retrieved_document_ids": [
             "DOC-HR",
-            "DOC-API",
-            "DOC-BILL",
-            "DOC-PWD"
+            "DOC-PWD",
+            "DOC-VPN"
           ]
         },
         {
           "id": "ev-006",
-          "context_precision": 0.25,
+          "context_precision": 0.3333,
           "context_recall": 1.0,
           "answer_relevance": 0.5,
           "faithfulness": 0.5,
@@ -193,8 +255,7 @@
           "retrieved_document_ids": [
             "DOC-NET",
             "DOC-PWD",
-            "DOC-API",
-            "DOC-VPN"
+            "DOC-API"
           ]
         },
         {
@@ -202,14 +263,9 @@
           "context_precision": 0.0,
           "context_recall": 0.0,
           "answer_relevance": 1.0,
-          "faithfulness": 1.0,
-          "grounded": true,
-          "retrieved_document_ids": [
-            "DOC-BILL",
-            "DOC-API",
-            "DOC-HR",
-            "DOC-PWD"
-          ]
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
         },
         {
           "id": "ev-008",
@@ -219,14 +275,79 @@
           "faithfulness": 0.0,
           "grounded": false,
           "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-CONTRACT-SOW",
+            "DOC-BILL",
+            "DOC-CONTRACT-MSA",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-VPN"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-CONTRACT-RISK",
+            "DOC-CONTRACT-SOW",
+            "DOC-BILL",
+            "DOC-CONTRACT-DPA"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-NET",
+            "DOC-CONTRACT-DPA",
+            "DOC-VPN",
+            "DOC-CONTRACT-MSA"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-CONTRACT-MSA"
+          ]
         }
       ]
     }
   },
   "lift_v2_over_v1": {
-    "context_precision": 0.125,
+    "context_precision": 0.109,
     "context_recall": 0.0,
     "answer_relevance": 0.0,
-    "faithfulness": 0.125
+    "faithfulness": 0.0769
   }
 }
