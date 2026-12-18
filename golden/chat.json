@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "id": "chat-001",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "Which clause covers payment obligations?" },
+      "expect": { "keywords": ["clause", "payment", "obligation"] },
+      "mock": "The Master Services Agreement clause requires monthly payment within 30 days of invoice; cite DOC-CONTRACT-MSA for the payment obligation."
+    },
+    {
+      "id": "chat-002",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "What liability cap should counsel review?" },
+      "expect": { "keywords": ["liability", "cap", "counsel"] },
+      "mock": "Counsel should review the limitation of liability clause for uncapped liability and broad indemnity; the risk clause library flags these as high risk."
+    },
+    {
+      "id": "chat-003",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "How do I cite the source contract in an answer?" },
+      "expect": { "keywords": ["contract", "cite", "source"] },
+      "mock": "Answer only from the contract context and cite the source document ID in square brackets, for example [DOC-CONTRACT-MSA]."
+    }
+  ]
+}

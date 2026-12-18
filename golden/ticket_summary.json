@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "id": "ts-001",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "CON-101",
+        "title": "MSA payment terms need review",
+        "requester": "counsel@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "The Master Services Agreement requires monthly payment within 30 days. Counsel wants the payment obligation and cure period summarized."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "obligation",
+        "entities": ["payment", "msa"],
+        "summary_keywords": ["payment", "obligation"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"obligation\", \"entities\": [\"payment\", \"msa\", \"invoice\"], \"summary\": \"The MSA creates a monthly payment obligation within 30 days of invoice and a 30-day cure period for breach.\"}"
+    },
+    {
+      "id": "ts-002",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "CON-102",
+        "title": "SOW termination notice clause",
+        "requester": "legal@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "The Statement of Work allows termination for convenience with 60 days notice and payment for completed work. Flag the termination notice requirement."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "termination",
+        "entities": ["termination", "notice"],
+        "summary_keywords": ["termination", "notice"]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"termination\", \"entities\": [\"termination\", \"notice\", \"sow\"], \"summary\": \"The SOW permits termination for convenience with 60 days notice and payment for work completed.\"}"
+    },
+    {
+      "id": "ts-003",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "CON-103",
+        "title": "DPA subprocessors and audit rights",
+        "requester": "privacy@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "The Data Processing Addendum permits subprocessors with prior notice and grants audit rights. Summarize the subprocessor and audit obligations."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "risk",
+        "entities": ["subprocessors", "audit"],
+        "summary_keywords": ["subprocessors", "audit"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"risk\", \"entities\": [\"subprocessors\", \"audit\", \"dpa\"], \"summary\": \"The DPA allows subprocessors only with prior notice and preserves audit rights for data processing compliance.\"}"
+    }
+  ]
+}
