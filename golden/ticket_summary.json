@@ -6,20 +6,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "CON-101",
-        "title": "MSA payment terms need review",
+        "id": "REC-001",
+        "title": "MSA obligation review",
         "requester": "counsel@example.com",
         "priority": "high",
         "status": "open",
-        "description": "The Master Services Agreement requires monthly payment within 30 days. Counsel wants the payment obligation and cure period summarized."
+        "description": "Review MSA for payment obligations, cure periods, and termination rights."
       },
       "expect": {
-        "severity": "medium",
-        "category": "obligation",
-        "entities": ["payment", "msa"],
-        "summary_keywords": ["payment", "obligation"]
+        "severity": "high",
+        "category": "contract",
+        "entities": [
+          "msa",
+          "obligations"
+        ],
+        "summary_keywords": [
+          "obligations",
+          "termination"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"obligation\", \"entities\": [\"payment\", \"msa\", \"invoice\"], \"summary\": \"The MSA creates a monthly payment obligation within 30 days of invoice and a 30-day cure period for breach.\"}"
+      "mock": "{\"severity\": \"high\", \"category\": \"contract\", \"entities\": [\"msa\", \"obligations\", \"domain\"], \"summary\": \"MSA obligation review: obligations; termination.\"}"
     },
     {
       "id": "ts-002",
@@ -27,20 +33,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "CON-102",
-        "title": "SOW termination notice clause",
-        "requester": "legal@example.com",
-        "priority": "high",
+        "id": "REC-002",
+        "title": "SOW milestone dates",
+        "requester": "pm@example.com",
+        "priority": "medium",
         "status": "open",
-        "description": "The Statement of Work allows termination for convenience with 60 days notice and payment for completed work. Flag the termination notice requirement."
+        "description": "Confirm milestone dates and acceptance criteria in the SOW."
       },
       "expect": {
-        "severity": "high",
-        "category": "termination",
-        "entities": ["termination", "notice"],
-        "summary_keywords": ["termination", "notice"]
+        "severity": "medium",
+        "category": "contract",
+        "entities": [
+          "sow",
+          "milestones"
+        ],
+        "summary_keywords": [
+          "milestones",
+          "dates"
+        ]
       },
-      "mock": "{\"severity\": \"high\", \"category\": \"termination\", \"entities\": [\"termination\", \"notice\", \"sow\"], \"summary\": \"The SOW permits termination for convenience with 60 days notice and payment for work completed.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"contract\", \"entities\": [\"sow\", \"milestones\", \"domain\"], \"summary\": \"SOW milestone dates: milestones; dates.\"}"
     },
     {
       "id": "ts-003",
@@ -48,20 +60,215 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "CON-103",
-        "title": "DPA subprocessors and audit rights",
+        "id": "REC-003",
+        "title": "DPA subprocessor risk",
         "requester": "privacy@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "DPA allows subprocessors; verify notice and audit rights."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "privacy",
+        "entities": [
+          "dpa",
+          "subprocessors"
+        ],
+        "summary_keywords": [
+          "subprocessors",
+          "audit"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"privacy\", \"entities\": [\"dpa\", \"subprocessors\", \"domain\"], \"summary\": \"DPA subprocessor risk: subprocessors; audit.\"}"
+    },
+    {
+      "id": "ts-004",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-004",
+        "title": "Uncapped liability clause",
+        "requester": "counsel@example.com",
+        "priority": "urgent",
+        "status": "open",
+        "description": "Vendor draft has uncapped liability; counsel must flag."
+      },
+      "expect": {
+        "severity": "critical",
+        "category": "risk",
+        "entities": [
+          "liability",
+          "uncapped"
+        ],
+        "summary_keywords": [
+          "liability",
+          "risk"
+        ]
+      },
+      "mock": "{\"severity\": \"critical\", \"category\": \"risk\", \"entities\": [\"liability\", \"uncapped\", \"domain\"], \"summary\": \"Uncapped liability clause: liability; risk.\"}"
+    },
+    {
+      "id": "ts-005",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-005",
+        "title": "Auto-renewal notice window",
+        "requester": "legal@example.com",
         "priority": "medium",
         "status": "open",
-        "description": "The Data Processing Addendum permits subprocessors with prior notice and grants audit rights. Summarize the subprocessor and audit obligations."
+        "description": "Contract auto-renews unless 60-day notice; calendar reminder needed."
       },
       "expect": {
         "severity": "medium",
-        "category": "risk",
-        "entities": ["subprocessors", "audit"],
-        "summary_keywords": ["subprocessors", "audit"]
+        "category": "contract",
+        "entities": [
+          "renewal",
+          "notice"
+        ],
+        "summary_keywords": [
+          "renewal",
+          "notice"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"risk\", \"entities\": [\"subprocessors\", \"audit\", \"dpa\"], \"summary\": \"The DPA allows subprocessors only with prior notice and preserves audit rights for data processing compliance.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"contract\", \"entities\": [\"renewal\", \"notice\", \"domain\"], \"summary\": \"Auto-renewal notice window: renewal; notice.\"}"
+    },
+    {
+      "id": "ts-006",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-006",
+        "title": "Governing law mismatch",
+        "requester": "counsel@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "MSA says Delaware; SOW says New York; reconcile."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "contract",
+        "entities": [
+          "governing",
+          "law"
+        ],
+        "summary_keywords": [
+          "governing",
+          "law"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"contract\", \"entities\": [\"governing\", \"law\", \"domain\"], \"summary\": \"Governing law mismatch: governing; law.\"}"
+    },
+    {
+      "id": "ts-007",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-007",
+        "title": "Payment term discrepancy",
+        "requester": "finance@example.com",
+        "priority": "low",
+        "status": "open",
+        "description": "Invoice says net-45; contract says net-30."
+      },
+      "expect": {
+        "severity": "low",
+        "category": "billing",
+        "entities": [
+          "payment",
+          "terms"
+        ],
+        "summary_keywords": [
+          "payment",
+          "terms"
+        ]
+      },
+      "mock": "{\"severity\": \"low\", \"category\": \"billing\", \"entities\": [\"payment\", \"terms\", \"domain\"], \"summary\": \"Payment term discrepancy: payment; terms.\"}"
+    },
+    {
+      "id": "ts-008",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-008",
+        "title": "Confidentiality survival period",
+        "requester": "legal@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "NDA confidentiality survives 2 years; confirm acceptable."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "privacy",
+        "entities": [
+          "confidentiality",
+          "nda"
+        ],
+        "summary_keywords": [
+          "confidentiality",
+          "survival"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"privacy\", \"entities\": [\"confidentiality\", \"nda\", \"domain\"], \"summary\": \"Confidentiality survival period: confidentiality; survival.\"}"
+    },
+    {
+      "id": "ts-009",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-009",
+        "title": "Dispute resolution forum",
+        "requester": "counsel@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Contract requires arbitration in Singapore; assess enforceability."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "dispute",
+        "entities": [
+          "arbitration",
+          "dispute"
+        ],
+        "summary_keywords": [
+          "arbitration",
+          "dispute"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"dispute\", \"entities\": [\"arbitration\", \"dispute\", \"domain\"], \"summary\": \"Dispute resolution forum: arbitration; dispute.\"}"
+    },
+    {
+      "id": "ts-010",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-010",
+        "title": "Change order approval",
+        "requester": "pm@example.com",
+        "priority": "low",
+        "status": "open",
+        "description": "Change order lacks written approval; hold deliverable."
+      },
+      "expect": {
+        "severity": "low",
+        "category": "contract",
+        "entities": [
+          "change",
+          "order"
+        ],
+        "summary_keywords": [
+          "change",
+          "approval"
+        ]
+      },
+      "mock": "{\"severity\": \"low\", \"category\": \"contract\", \"entities\": [\"change\", \"order\", \"domain\"], \"summary\": \"Change order approval: change; approval.\"}"
     }
   ]
 }

@@ -5,27 +5,170 @@
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "Which clause covers payment obligations?" },
-      "expect": { "keywords": ["clause", "payment", "obligation"] },
-      "mock": "The Master Services Agreement clause requires monthly payment within 30 days of invoice; cite DOC-CONTRACT-MSA for the payment obligation."
+      "input": {
+        "message": "How do I extract obligations from a contract?"
+      },
+      "expect": {
+        "keywords": [
+          "obligations",
+          "extract",
+          "contract"
+        ]
+      },
+      "mock": "How do I extract obligations from a contract? Answer: obligations; extract; contract."
     },
     {
       "id": "chat-002",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "What liability cap should counsel review?" },
-      "expect": { "keywords": ["liability", "cap", "counsel"] },
-      "mock": "Counsel should review the limitation of liability clause for uncapped liability and broad indemnity; the risk clause library flags these as high risk."
+      "input": {
+        "message": "Which dates should counsel verify?"
+      },
+      "expect": {
+        "keywords": [
+          "dates",
+          "effective",
+          "termination"
+        ]
+      },
+      "mock": "Which dates should counsel verify? Answer: dates; effective; termination."
     },
     {
       "id": "chat-003",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "How do I cite the source contract in an answer?" },
-      "expect": { "keywords": ["contract", "cite", "source"] },
-      "mock": "Answer only from the contract context and cite the source document ID in square brackets, for example [DOC-CONTRACT-MSA]."
+      "input": {
+        "message": "How do I flag risk clauses?"
+      },
+      "expect": {
+        "keywords": [
+          "risk",
+          "clauses",
+          "liability"
+        ]
+      },
+      "mock": "How do I flag risk clauses? Answer: risk; clauses; liability."
+    },
+    {
+      "id": "chat-004",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Can you answer with citations?"
+      },
+      "expect": {
+        "keywords": [
+          "citations",
+          "counsel",
+          "contract"
+        ]
+      },
+      "mock": "Can you answer with citations? Answer: citations; counsel; contract."
+    },
+    {
+      "id": "chat-005",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "What are the renewal terms?"
+      },
+      "expect": {
+        "keywords": [
+          "renewal",
+          "contract",
+          "notice"
+        ]
+      },
+      "mock": "What are the renewal terms? Answer: renewal; contract; notice."
+    },
+    {
+      "id": "chat-006",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How is liability capped?"
+      },
+      "expect": {
+        "keywords": [
+          "liability",
+          "cap",
+          "risk"
+        ]
+      },
+      "mock": "How is liability capped? Answer: liability; cap; risk."
+    },
+    {
+      "id": "chat-007",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Which governing law applies?"
+      },
+      "expect": {
+        "keywords": [
+          "governing",
+          "law",
+          "jurisdiction"
+        ]
+      },
+      "mock": "Which governing law applies? Answer: governing; law; jurisdiction."
+    },
+    {
+      "id": "chat-008",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "What are the payment terms?"
+      },
+      "expect": {
+        "keywords": [
+          "payment",
+          "terms",
+          "invoice"
+        ]
+      },
+      "mock": "What are the payment terms? Answer: payment; terms; invoice."
+    },
+    {
+      "id": "chat-009",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Is there a confidentiality clause?"
+      },
+      "expect": {
+        "keywords": [
+          "confidentiality",
+          "nda",
+          "data"
+        ]
+      },
+      "mock": "Is there a confidentiality clause? Answer: confidentiality; nda; data."
+    },
+    {
+      "id": "chat-010",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How are disputes resolved?"
+      },
+      "expect": {
+        "keywords": [
+          "dispute",
+          "resolution",
+          "arbitration"
+        ]
+      },
+      "mock": "How are disputes resolved? Answer: dispute; resolution; arbitration."
     }
   ]
 }
